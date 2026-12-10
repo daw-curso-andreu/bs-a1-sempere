@@ -1,3 +1,4 @@
+import { CurrencyPipe, UpperCasePipe } from '@angular/common';
 import { Component, input } from '@angular/core';
 
 export interface Actividad {
@@ -6,11 +7,12 @@ export interface Actividad {
   descripcion: string;
   icono: string;
   edades: string;
+  cuota: number;
 }
 
 @Component({
   selector: 'app-actividad-card',
-  imports: [],
+  imports: [CurrencyPipe, UpperCasePipe],
   templateUrl: './actividad-card.html',
   // Las clases de la rejilla van en el propio elemento para que sea hijo directo de .row
   host: {

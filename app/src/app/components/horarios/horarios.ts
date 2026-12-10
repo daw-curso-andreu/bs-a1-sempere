@@ -1,3 +1,4 @@
+import { UpperCasePipe } from '@angular/common';
 import { Component } from '@angular/core';
 
 interface Franja {
@@ -8,7 +9,7 @@ interface Franja {
 
 @Component({
   selector: 'app-horarios',
-  imports: [],
+  imports: [UpperCasePipe],
   templateUrl: './horarios.html',
 })
 export class Horarios {

@@ -61,6 +61,7 @@ components/
 ├── actividad-card/   Tarjeta de una actividad (recibe `actividad` con input())
 ├── horarios/         Tabla de horarios semanales (@for anidado y @if)
 ├── monitores/        Equipo de monitores con foto, nombre y especialidad
+├── faq/              Acordeón de preguntas frecuentes (ampliación)
 └── pie-de-pagina/    Datos de contacto y año actual calculado con JavaScript
 ```
 
@@ -69,6 +70,13 @@ components/
 - **Clases `col-*` en el host:** en Angular el elemento del componente queda entre `.row` y la columna, lo que rompería la rejilla. Por eso `ActividadCard` declara las clases de columna (y el `id` de cada actividad) en su propiedad `host`.
 - **Dropdown y enlaces:** el menú de Actividades enlaza con el `id` de cada tarjeta (`actividad-<slug>`).
 
+## Ampliaciones realizadas
+
+- **Acordeón (`accordion`)** con preguntas frecuentes en el componente `faq`, generado con `@for` desde un array. Funciona con el JS de Bootstrap, y al abrir una pregunta se cierra la anterior.
+- **Pipes de Angular:**
+  - `uppercase` para los días de la tabla de horarios y las edades de cada actividad.
+  - `currency` para la cuota mensual de cada actividad (por ejemplo `35,00 €`). Para que use el formato español se registra el locale `es` en `app.config.ts`.
+
 ## Uso de inteligencia artificial
 
 Parte del código se ha desarrollado con ayuda de **Claude Code** (Anthropic), revisándolo y probándolo paso a paso. Se indica aquí para que quede constancia:
@@ -76,6 +84,7 @@ Parte del código se ha desarrollado con ayuda de **Claude Code** (Anthropic), r
 - Creación inicial del proyecto Angular y configuración de Bootstrap en `angular.json`.
 - Generación de los componentes con `ng generate` y sus plantillas HTML con las clases de Bootstrap (las vistas y los estilos).
 - Lógica de los componentes en TypeScript: arrays de datos, `@for`, `@if` e `input()`.
+- Ampliaciones: componente `faq` con el acordeón y uso de los pipes `uppercase` y `currency` (incluido el locale `es`).
 - Imágenes SVG de relleno (`app/public/hero.svg` y `app/public/monitores/`).
 - Este README.
 
