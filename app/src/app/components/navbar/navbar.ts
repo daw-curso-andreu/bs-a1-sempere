@@ -18,6 +18,7 @@ export class Navbar {
   protected readonly enlaces = [
     { nombre: 'Horarios', href: '#horarios' },
     { nombre: 'Equipo', href: '#equipo' },
+    { nombre: 'FAQ', href: '#faq' },
     { nombre: 'Contacto', href: '#contacto' },
   ];
 }
