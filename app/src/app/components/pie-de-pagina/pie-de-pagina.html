@@ -1,5 +1,28 @@
-<footer class="bg-dark text-light py-4">
+<footer id="contacto" class="bg-dark text-light py-5">
   <div class="container">
-    <!-- TODO: datos de contacto -->
+    <div class="row gy-4">
+      <div class="col-12 col-md-4">
+        <h2 class="h5 fw-bold">Club Deportivo Los Pinos</h2>
+        <p class="mb-0">Deporte para todas las edades, en el corazón del pueblo.</p>
+      </div>
+      <div class="col-12 col-md-4">
+        <h2 class="h5 fw-bold">Contacto</h2>
+        <ul class="list-unstyled mb-0">
+          <li>{{ contacto.direccion }}</li>
+          <li>
+            <a class="link-light" [href]="'tel:' + contacto.telefono.replaceAll(' ', '')">{{ contacto.telefono }}</a>
+          </li>
+          <li>
+            <a class="link-light" [href]="'mailto:' + contacto.email">{{ contacto.email }}</a>
+          </li>
+        </ul>
+      </div>
+      <div class="col-12 col-md-4">
+        <h2 class="h5 fw-bold">Atención en secretaría</h2>
+        <p class="mb-0">{{ contacto.atencion }}</p>
+      </div>
+    </div>
+    <hr class="my-4" />
+    <p class="text-center small mb-0">© {{ anio }} Club Deportivo Los Pinos. Todos los derechos reservados.</p>
   </div>
 </footer>
