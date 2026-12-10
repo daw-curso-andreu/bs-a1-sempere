@@ -80,5 +80,3 @@ Parte del código se ha desarrollado con ayuda de **Claude Code** (Anthropic), r
 - Este README.
 
 Los textos, los datos de ejemplo y su adaptación al ejercicio son de ejemplo y pueden modificarse.
-
-[ Revisa esta lista y ajústala a lo que hayas escrito tú. ]
