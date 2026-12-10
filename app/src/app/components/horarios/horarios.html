@@ -1,5 +1,34 @@
 <section id="horarios" class="py-5 bg-body-tertiary">
   <div class="container">
-    <!-- TODO: tabla de horarios semanales -->
+    <h2 class="text-center fw-bold mb-4">Horarios semanales</h2>
+    <div class="table-responsive">
+      <table class="table table-striped table-bordered text-center align-middle mb-0">
+        <caption class="visually-hidden">Horario semanal de actividades de lunes a viernes</caption>
+        <thead class="table-primary">
+          <tr>
+            <th scope="col">Hora</th>
+            @for (dia of dias; track dia) {
+              <th scope="col">{{ dia }}</th>
+            }
+          </tr>
+        </thead>
+        <tbody>
+          @for (franja of franjas; track franja.hora) {
+            <tr>
+              <th scope="row" class="text-nowrap">{{ franja.hora }}</th>
+              @for (clase of franja.clases; track $index) {
+                <td>
+                  @if (clase) {
+                    {{ clase }}
+                  } @else {
+                    <span class="text-body-secondary">—</span>
+                  }
+                </td>
+              }
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
   </div>
 </section>
