@@ -1,7 +1,24 @@
 <section id="equipo" class="py-5">
   <div class="container">
-    <div class="row g-4">
-      <!-- TODO: monitores con foto, nombre y especialidad -->
+    <h2 class="text-center fw-bold mb-4">Nuestro equipo de monitores</h2>
+    <div class="row g-4 justify-content-center">
+      @for (monitor of monitores; track monitor.nombre) {
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card h-100 text-center shadow-sm">
+            <div class="card-body">
+              <img
+                [src]="monitor.foto"
+                [alt]="'Foto de ' + monitor.nombre"
+                class="rounded-circle mb-3"
+                width="120"
+                height="120"
+              />
+              <h3 class="card-title h5">{{ monitor.nombre }}</h3>
+              <p class="card-text text-body-secondary mb-0">{{ monitor.especialidad }}</p>
+            </div>
+          </div>
+        </div>
+      }
     </div>
   </div>
 </section>
