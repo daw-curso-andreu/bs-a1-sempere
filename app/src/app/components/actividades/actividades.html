@@ -1,7 +1,10 @@
 <section id="actividades" class="py-5">
   <div class="container">
+    <h2 class="text-center fw-bold mb-4">Nuestras actividades</h2>
     <div class="row g-4">
-      <!-- TODO: @for sobre el array de actividades -> <app-actividad-card /> -->
+      @for (actividad of actividades; track actividad.slug) {
+        <app-actividad-card [actividad]="actividad" />
+      }
     </div>
   </div>
 </section>
