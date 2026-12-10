@@ -5,4 +5,19 @@ import { Component } from '@angular/core';
   imports: [],
   templateUrl: './navbar.html',
 })
-export class Navbar {}
+export class Navbar {
+  protected readonly actividades = [
+    { nombre: 'Natación', href: '#actividad-natacion' },
+    { nombre: 'Pádel', href: '#actividad-padel' },
+    { nombre: 'Fútbol sala', href: '#actividad-futbol-sala' },
+    { nombre: 'Yoga', href: '#actividad-yoga' },
+    { nombre: 'Baloncesto', href: '#actividad-baloncesto' },
+    { nombre: 'Spinning', href: '#actividad-spinning' },
+  ];
+
+  protected readonly enlaces = [
+    { nombre: 'Horarios', href: '#horarios' },
+    { nombre: 'Equipo', href: '#equipo' },
+    { nombre: 'Contacto', href: '#contacto' },
+  ];
+}
