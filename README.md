@@ -87,7 +87,3 @@ Parte del código se ha desarrollado con ayuda de **Claude Code** (Anthropic), r
 - Ampliaciones: componente `faq` con el acordeón y uso de los pipes `uppercase` y `currency` (incluido el locale `es`).
 - Imágenes SVG de relleno (`app/public/hero.svg` y `app/public/monitores/`).
 - Este README.
-
-Los textos, los datos de ejemplo y su adaptación al ejercicio son de ejemplo y pueden modificarse.
-
-[ Revisa esta lista y ajústala a lo que hayas escrito tú. ]
